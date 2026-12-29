@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_cpn_model.pth",
+      "run": "po_cpn",
+      "sha256": "903afbe5524a3b92b9a4902acc7b25fde6aadb5b8e9a92607d180baaaed25155",
+      "mb": 7.8
+    }
+  ]
+}
